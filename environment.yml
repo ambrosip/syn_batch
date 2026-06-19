@@ -1,0 +1,22 @@
+# Recommended install path. conda-forge ships numpy/scipy already linked against a
+# properly-built OpenBLAS, so you do NOT need to install OpenBLAS or export any
+# threading variables by hand. ANTsPy is pip-only, installed into the same env.
+#
+#   conda env create -f environment.yml      # or: mamba env create -f environment.yml
+#   conda activate mc-syn
+#   python motion_correct_syn.py INPUT_DIR OUTPUT_DIR
+name: mc-syn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - scikit-image
+  - tifffile
+  - imageio
+  - imageio-ffmpeg      # bundles an ffmpeg binary -> no system ffmpeg needed
+  - joblib
+  - pip
+  - pip:
+      - antspyx

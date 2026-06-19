@@ -1,0 +1,16 @@
+# venv / pip install path (alternative to environment.yml).
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Note: the pip numpy wheel bundles its own OpenBLAS, and the script forces
+# single-threaded BLAS internally, so the manual OpenBLAS setup you needed before
+# should no longer be necessary. If you still hit a BLAS threading error, prefer
+# the conda environment.yml, which avoids the issue entirely.
+numpy
+scipy
+scikit-image
+tifffile
+imageio
+imageio-ffmpeg
+joblib
+antspyx
